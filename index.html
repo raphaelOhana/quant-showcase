@@ -195,7 +195,7 @@ function liveBlock(){if(!LIVE)return '';
    </div>
    <p class="mt-2 text-[11px] leading-relaxed text-neutral-500 dark:text-neutral-400">Par mois : ${mrows}</p>
    <div class="mt-3 flex flex-col gap-2 rounded-lg bg-white/60 p-3 text-[11px] leading-relaxed dark:bg-neutral-900/40">
-     <p class="text-neutral-600 dark:text-neutral-400"><strong class="font-semibold text-amber-700 dark:text-amber-400">Échantillon non significatif.</strong> ${LIVE.days} jours de bourse ne valident pas une stratégie à ${(D.ibs.stats.cagr*100).toFixed(0)}%/an et ${(D.ibs.stats.maxDrawdown*100).toFixed(0)}% de drawdown. Ces chiffres sont un début de piste réelle, pas un track record.</p>
+     <p class="text-neutral-600 dark:text-neutral-400"><strong class="font-semibold text-amber-700 dark:text-amber-400">Échantillon non significatif.</strong> ${LIVE.days} jours de bourse ne valident pas une stratégie à ${(D.opt.stats.cagr*100).toFixed(0)}%/an et ${(D.opt.stats.maxDrawdown*100).toFixed(0)}% de drawdown. Ces chiffres sont un début de piste réelle, pas un track record.</p>
      <p class="text-neutral-600 dark:text-neutral-400"><strong class="font-semibold ${slipOK?'text-emerald-700 dark:text-emerald-400':'text-neutral-800 dark:text-neutral-200'}">Exécution conforme au backtest.</strong> Slippage réel moyen ${(LIVE.realSlip*100).toFixed(2)}% à l'entrée (${LIVE.slipSample} ordres), contre +${(LIVE.assumedSlip*100).toFixed(2)}% supposé par le backtest — les exécutions réelles sont ${slipOK?'meilleures':'moins bonnes'} que l'hypothèse.</p>
    </div>
    <canvas class="livechart mt-3 w-full" width="1000" height="200"></canvas>
